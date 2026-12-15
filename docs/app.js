@@ -185,7 +185,7 @@
   }
 
   // ---- Refresh tab: dispatch the GitHub Actions workflow for a custom date range ----
-  const REPO = "agarayush/Funding-Tracker", WORKFLOW = "weekly-update.yml", MAX_DAYS = 365, TOKEN_KEY = "ft_github_token";
+  const REPO = "capitarvd/Capitar-Funding-Tracker", WORKFLOW = "weekly-update.yml", MAX_DAYS = 365, TOKEN_KEY = "ft_github_token";
   const isoDay = (d) => d.toISOString().slice(0, 10);
   const daysAgo = (n) => { const d = new Date(); d.setDate(d.getDate() - n); return isoDay(d); };
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
@@ -209,7 +209,7 @@
         const status = run.status === "completed" ? (run.conclusion === "success" ? "Done" : run.conclusion || "Done") : run.status === "queued" ? "Queued" : "Running";
         const mins = run.status === "completed" ? Math.max(1, Math.round((new Date(run.updated_at) - new Date(run.run_started_at || run.created_at)) / 60000)) + " min" : "";
         return `<tr><td>${esc(new Date(run.created_at).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" }))}</td>
-          <td>${run.event === "schedule" ? "Weekly (automatic)" : "Manual"}</td><td>${esc(status)}</td><td class="num">${mins}</td>
+          <td>${run.event === "schedule" ? "Daily (automatic)" : "Manual"}</td><td>${esc(status)}</td><td class="num">${mins}</td>
           <td><a href="${esc(run.html_url)}" target="_blank" rel="noopener">Details</a></td></tr>`;
       }).join("");
       $("#r-runs").innerHTML = `<thead><tr><th>Started</th><th>Type</th><th>Status</th><th class="num">Took</th><th></th></tr></thead><tbody>${rows || '<tr><td colspan="5" class="empty">No runs yet</td></tr>'}</tbody>`;

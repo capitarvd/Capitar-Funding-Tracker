@@ -1,6 +1,6 @@
 # India Funding Tracker
 
-A weekly tracker of Indian startup funding rounds, scraped from
+A daily tracker of Indian startup funding rounds, scraped from
 [VIE Stories](https://viestories.com/funding-alert) and [YourStory](https://yourstory.com/category/funding),
 published as a static website on GitHub Pages.
 
@@ -41,7 +41,7 @@ from the tracked deals when a key is set (when a sector is new, has grown by 5+ 
 pip install -r requirements.txt
 export ANTHROPIC_API_KEY=sk-ant-...      # optional but recommended
 python -m scraper.run --days 90          # first run: 3-month backfill
-python -m scraper.run                    # weekly: since last run, with 7-day overlap
+python -m scraper.run                    # incremental: since last run, with 7-day overlap
 python -m pytest -q tests
 ```
 
@@ -50,18 +50,18 @@ Useful flags: `--sources viestories`, `--reprocess` (ignore the processed-URL ca
 
 To preview the site locally: `cd docs && python -m http.server` and open http://localhost:8000.
 
-## Hosting and the weekly schedule
+## Hosting and the daily schedule
 
 1. **Settings → Pages → Build and deployment → Source: GitHub Actions.**
 2. **Settings → Secrets and variables → Actions → New repository secret:** `ANTHROPIC_API_KEY`.
-3. **Actions → Weekly funding update → Run workflow** with `days = 90` for the first backfill.
+3. **Actions → Daily funding update → Run workflow** with `days = 90` for the first backfill.
 
-After that, the workflow runs every Monday at 09:00 IST, commits the new data, and redeploys the site.
+After that, the workflow runs every day at 09:00 IST, commits the new data, and redeploys the site.
 
 ## Data files (`docs/data/`)
 
 - `deals.json`: every deal, newest first
 - `sectors.json`: sector briefs, tailwinds, headwinds, stats
 - `coverage.json`: per-week, per-source counts and the last 60 runs
-- `processed.json`: URLs already handled (so weekly runs only fetch new articles)
+- `processed.json`: URLs already handled (so scheduled runs only fetch new articles)
 - `state.json`: last run time

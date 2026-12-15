@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>India Funding Tracker</title>
-<meta name="description" content="Indian startup funding rounds, tracked weekly from VIE Stories and YourStory, with AI-written sector tailwinds and headwinds.">
+<meta name="description" content="Indian startup funding rounds, tracked daily from VIE Stories and YourStory, with AI-written sector tailwinds and headwinds.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,7 +12,7 @@
   <div class="wrap">
     <div class="brand">
       <h1>India Funding Tracker</h1>
-      <p class="sub">Startup rounds from <a href="https://viestories.com/funding-alert" target="_blank" rel="noopener">VIE Stories</a> and <a href="https://yourstory.com/category/funding" target="_blank" rel="noopener">YourStory</a>, refreshed weekly. <span id="updated"></span></p>
+      <p class="sub">Startup rounds from <a href="https://viestories.com/funding-alert" target="_blank" rel="noopener">VIE Stories</a> and <a href="https://yourstory.com/category/funding" target="_blank" rel="noopener">YourStory</a>, refreshed daily. <span id="updated"></span></p>
     </div>
     <nav class="tabs" role="tablist">
       <button class="tab active" data-tab="deals" role="tab">Deals</button>
@@ -87,7 +87,7 @@
   </section>
 
   <section id="tab-refresh" class="panel" hidden>
-    <p class="muted intro">Fetch and update deals for any date range in the last 12 months. The update runs on GitHub Actions and usually takes 3 to 15 minutes, depending on the length of the range. The site refreshes itself when the run finishes. The automatic weekly run continues every Monday regardless.</p>
+    <p class="muted intro">Fetch and update deals for any date range in the last 12 months. The update runs on GitHub Actions and usually takes 3 to 15 minutes, depending on the length of the range. The site refreshes itself when the run finishes. The automatic daily run continues every morning regardless.</p>
     <div class="card refresh-card">
       <div class="card-head"><h2>Choose a date range</h2><span class="muted" id="range-limit"></span></div>
       <form id="refresh-form" class="refresh-form">

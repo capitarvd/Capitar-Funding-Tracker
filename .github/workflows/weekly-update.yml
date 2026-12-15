@@ -1,8 +1,8 @@
-name: Weekly funding update
+name: Daily funding update
 
 on:
   schedule:
-    - cron: "30 3 * * 1"   # every Monday 09:00 IST
+    - cron: "30 3 * * *"   # every day 09:00 IST
   workflow_dispatch:
     inputs:
       days:

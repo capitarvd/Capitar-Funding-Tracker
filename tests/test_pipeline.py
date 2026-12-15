@@ -87,6 +87,10 @@ def test_classify():
     assert classify("swipe-based trivia and puzzle app") == "Media, Gaming & Content"
     assert classify("digital lending NBFC for MSMEs") == "Fintech"
     assert classify("venture capital firm") == "Other"  # 'capital' must not match 'api'
+    # the company's name must not drive the sector ("SOLARA" is not "solar")
+    head = "SOLARA Raises Rs 250 Crore from Faering Capital to Expand Its Home Appliances Business"
+    assert classify(head, "SOLARA") == "D2C & Consumer Brands"
+    assert classify("SolarSquare raises funds for rooftop installs", "SolarSquare") == "Climate & Cleantech"
 
 
 def test_slug_filter():

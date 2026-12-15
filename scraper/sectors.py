@@ -5,7 +5,7 @@ SECTORS = {
     "Fintech": r"fintech|payment|lending|loan|credit|neobank|insurtech|insurance|wealth|invest(ing|ment) app|upi|nbfc|stock|trading|crypto|web3|blockchain|bank",
     "AI & Deeptech": r"\bai\b|artificial intelligence|machine learning|\bllm|genai|generative|deep ?tech|robotic|semiconductor|chip|quantum|computer vision|drone|autonomous|space ?tech|satellite",
     "SaaS & Enterprise Tech": r"saas|b2b software|enterprise|crm|erp|workflow|cybersecurity|security platform|devops|developer|cloud|api|hr ?tech|martech|sales platform|analytics platform",
-    "D2C & Consumer Brands": r"d2c|direct-to-consumer|brand|apparel|fashion|beauty|skincare|cosmetic|personal care|jewel|footwear|snack|beverage|food brand|nutrition|pet ?care|petfood",
+    "D2C & Consumer Brands": r"d2c|appliance|kitchenware|cookware|consumer durable|direct-to-consumer|brand|apparel|fashion|beauty|skincare|cosmetic|personal care|jewel|footwear|snack|beverage|food brand|nutrition|pet ?care|petfood",
     "E-commerce & Quick Commerce": r"e-?commerce|marketplace|quick commerce|q-?commerce|social commerce|reseller|online store|retail tech",
     "Healthtech & Biotech": r"health|medical|medtech|hospital|clinic|diagnostic|pharma|biotech|genomic|wellness|mental health|fitness|telemedicine|elder ?care",
     "Edtech": r"edtech|education|learning|upskill|school|student|tutor|exam|test prep|course",
@@ -29,8 +29,33 @@ ROUNDS = [
 _COMPILED = {k: re.compile(r"\b(?:" + v + ")", re.I) for k, v in SECTORS.items()}
 
 
-def classify(text):
+_NAME_SUFFIX = re.compile(r"(?:s|es|ics|care|cy|y|ing|ings|al|er|ers|ed)", re.I)
+
+
+def _mask_name(company):
+    """Blank out keyword hits inside the company's name that stop mid-word.
+
+    "SOLARA" is not a solar company, but "SolarSquare", "Ather Energy", "Doodhvale Farms"
+    and "Physioplus Healthcare" still count.
+    """
+    name = company or ""
+    for rx in _COMPILED.values():
+        for m in rx.finditer(name):
+            e = m.end()
+            if e >= len(name) or not name[e].isalnum() or (name[e].isupper() and name[e - 1].islower()):
+                continue
+            if re.search(r"[a-z][A-Z]", m.group(0)):  # spans a camel-case join, e.g. "FarMart"
+                continue
+            rest = re.match(r"[A-Za-z0-9]+", name[e:]).group(0)
+            if not _NAME_SUFFIX.fullmatch(rest):
+                name = name[:m.start()] + " " * (e - m.start()) + name[e:]
+    return name
+
+
+def classify(text, company=""):
     """Pick the sector whose keywords appear most often in `text`."""
+    if company and len(company.strip()) >= 3:
+        text = re.sub(re.escape(company.strip()), _mask_name(company.strip()), text, flags=re.I)
     scores = {k: len(rx.findall(text)) for k, rx in _COMPILED.items()}
     best = max(scores, key=scores.get)
     return best if scores[best] else "Other"

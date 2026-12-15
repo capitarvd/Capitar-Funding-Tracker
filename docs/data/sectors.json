@@ -18,12 +18,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 66,
-  "total_usd_mn": 1825.1,
+  "deal_count": 67,
+  "total_usd_mn": 1832.48,
   "top_rounds": [
    [
     "Undisclosed",
-    28
+    29
    ],
    [
     "Series A",
@@ -92,12 +92,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 169,
-  "total_usd_mn": 2273.35,
+  "deal_count": 171,
+  "total_usd_mn": 2289.75,
   "top_rounds": [
    [
     "Seed",
-    43
+    45
    ],
    [
     "Series A",
@@ -240,8 +240,8 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 100,
-  "total_usd_mn": 1457.32,
+  "deal_count": 101,
+  "total_usd_mn": 1462.32,
   "top_rounds": [
    [
     "Undisclosed",
@@ -257,10 +257,14 @@
    ],
    [
     "Series A",
-    12
+    13
    ]
   ],
   "top_investors": [
+   [
+    "Sharrp Ventures",
+    4
+   ],
    [
     "V3 Ventures",
     4
@@ -274,10 +278,6 @@
     3
    ],
    [
-    "Sharrp Ventures",
-    3
-   ],
-   [
     "Stride Ventures",
     3
    ],
@@ -286,11 +286,11 @@
     3
    ],
    [
-    "Indian Angel Network (IAN)",
+    "Daksham Growth Ventures",
     2
    ],
    [
-    "Unilever Ventures",
+    "Indian Angel Network (IAN)",
     2
    ]
   ]
@@ -536,12 +536,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 42,
-  "total_usd_mn": 5414.89,
+  "deal_count": 43,
+  "total_usd_mn": 5443.3,
   "top_rounds": [
    [
     "Undisclosed",
-    15
+    16
    ],
    [
     "Seed",
@@ -684,12 +684,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 13,
-  "total_usd_mn": 127.72,
+  "deal_count": 14,
+  "total_usd_mn": 152.72,
   "top_rounds": [
    [
     "Undisclosed",
-    4
+    5
    ],
    [
     "Seed",
@@ -980,12 +980,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 44,
-  "total_usd_mn": 622.58,
+  "deal_count": 45,
+  "total_usd_mn": 630.88,
   "top_rounds": [
    [
     "Undisclosed",
-    13
+    14
    ],
    [
     "Seed",

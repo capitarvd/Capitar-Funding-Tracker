@@ -1,5 +1,196 @@
 [
  {
+  "id": "1ff9e9a99790",
+  "date": "2026-12-15",
+  "company": "Y Combinator backed Kara",
+  "company_brief": "The startup develops diamond materials and semiconductor integration technologies, with the long-term aim of building computer chips out of diamond.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Seed",
+  "amount_text": "$8.2M",
+  "amount_usd_mn": 8.2,
+  "amount_inr_cr": 72.16,
+  "lead_investors": [
+   "Initialized Capital"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "diamonds because of what they can do,\" said Aarin Jhaveri, Co-founder and CEO of Kara",
+  "headline": "Y Combinator backed Kara raises $8.2M in seed funding",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "2c17b56df61c",
+  "date": "2026-12-15",
+  "company": "SOLARA",
+  "company_brief": "Founded in 2022 by Gopal Kolli and Swetha Parvathaneni, SOLARA is a home and kitchen appliances brand that focuses on products for healthier cooking and everyday use.",
+  "sector": "Climate & Cleantech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 250 Crore",
+  "amount_usd_mn": 28.409,
+  "amount_inr_cr": 250.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "Hyderabad",
+  "use_of_funds": "launch new products, expand its manufacturing operations and grow its retail presence across India",
+  "headline": "SOLARA Raises Rs 250 Crore from Faering Capital to Expand Its Home Appliances Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/solara-raises-rs-250-crore-from-faering-capital-to-expand-its-home-appliances-business-12911530"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/kitchen-appliances-brand-solara-raises-rs-250-cr-growth-equity-faering-capital"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "6f5c9202399e",
+  "date": "2026-12-15",
+  "company": "Probus",
+  "company_brief": "The company will also explore expansion into select non-insurance products and services.",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 65 Cr",
+  "amount_usd_mn": 7.386,
+  "amount_inr_cr": 65.0,
+  "lead_investors": [
+   "Pentara Capital"
+  ],
+  "investors": [],
+  "city": "New Delhi",
+  "use_of_funds": "the fresh capital towards strengthening its artificial intelligence (AI), automation and digital capabilities",
+  "headline": "InsurTech platform Probus raises Rs 65 Cr from Pentara Capital",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "789dc48ce5d8",
+  "date": "2026-12-15",
+  "company": "Kara",
+  "company_brief": "The company is building diamond-based technology that could make future computer chips faster and more efficient.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Seed",
+  "amount_text": "$8.2 Million",
+  "amount_usd_mn": 8.2,
+  "amount_inr_cr": 72.16,
+  "lead_investors": [
+   "Initialized Capital"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "improve its diamond production, chip integration and research work",
+  "headline": "Kara Secures $8.2 Million Seed Round to Build Diamond Semiconductor Technology",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/kara-secures-82-million-seed-round-to-build-diamond-semiconductor-technology-12911466"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "11ecbbdfe78f",
+  "date": "2026-12-15",
+  "company": "Creme Castle",
+  "company_brief": "The company also plans to open its first offline stores in Delhi-NCR.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "",
+  "round": "Series A",
+  "amount_text": "$5M",
+  "amount_usd_mn": 5.0,
+  "amount_inr_cr": 44.0,
+  "lead_investors": [
+   "Sharrp Ventures"
+  ],
+  "investors": [
+   "AYRA Ventures",
+   "Daksham Growth Ventures"
+  ],
+  "city": "Noida",
+  "use_of_funds": "expansion into Southern market, opening of offline stores in Delhi-NCR and hiring\r\n\r\n Creme Castle, the Noida based dessert brand, has raised $5 million in a Series A funding round led by Sharrp Ventu",
+  "headline": "Dessert brand Creme Castle raises $5M in Series A led by Sharrp Ventures",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/dessert-brand-creme-castle-raises-5-million-in-series-a-led-by-sharrp-ventures"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "680dc49be752",
+  "date": "2026-12-15",
+  "company": "Country Delight",
+  "company_brief": "It also plans to expand its reach and invest in brand-building activities.",
+  "sector": "Logistics & Supply Chain",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "$25M",
+  "amount_usd_mn": 25.0,
+  "amount_inr_cr": 220.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "expand capacity, strengthen its supply chain and grow its protein-rich dairy portfolio",
+  "headline": "Country Delight raises $25M from existing investor Temasek",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/funding-country-delight-25million-from-existing-investor-temasek"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "ba78c3d5950f",
+  "date": "2026-12-15",
+  "company": "ASTRM Intelligence Labs",
+  "company_brief": "Founded in 2025 by Uddeshya Upadhyay and Shivam Nitin Kajale, ASTRM Intelligence Labs is building an AI-powered platform for the Indian armed forces.",
+  "sector": "Manufacturing & Industrial",
+  "sub_sector": "Bengaluru-based defence technology startup",
+  "round": "Undisclosed",
+  "amount_text": "$8.3 Million",
+  "amount_usd_mn": 8.3,
+  "amount_inr_cr": 73.04,
+  "lead_investors": [
+   "Elevation Capital"
+  ],
+  "investors": [
+   "Meraki Labs"
+  ],
+  "city": "Bengaluru",
+  "use_of_funds": "improve its technology, strengthen its research work and expand its research and engineering teams",
+  "headline": "ASTRM Intelligence Labs Secures $8.3 Million Funding Led by Elevation Capital",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/astrm-intelligence-labs-secures-83-million-funding-led-by-elevation-capital-12910995"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
   "id": "7d1a1a102599",
   "date": "2026-12-14",
   "company": "Trefoil Packaging",

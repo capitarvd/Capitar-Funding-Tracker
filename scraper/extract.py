@@ -185,9 +185,9 @@ def heuristic_extract(art):
     brief = " ".join(brief_parts)[:420]
 
     head_text = f"{title} {appositive or ''} {desc_meta}"
-    sector = classify(f"{head_text} {head_text} {brief}")
+    sector = classify(f"{head_text} {head_text} {brief}", company)
     if sector == "Other":
-        sector = classify(opening[:2000])
+        sector = classify(opening[:2000], company)
     sub_sector = ""
     if appositive:
         sub_sector = re.sub(r"^(?:an?|the|India's|India’s)\s+", "", appositive.strip(), flags=re.I)

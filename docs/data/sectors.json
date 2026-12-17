@@ -92,12 +92,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 171,
-  "total_usd_mn": 2289.75,
+  "deal_count": 175,
+  "total_usd_mn": 2311.92,
   "top_rounds": [
    [
     "Seed",
-    45
+    47
    ],
    [
     "Series A",
@@ -105,21 +105,25 @@
    ],
    [
     "Undisclosed",
-    27
+    28
    ],
    [
     "Pre-Seed",
-    22
+    23
    ]
   ],
   "top_investors": [
    [
     "Accel",
-    12
+    13
    ],
    [
     "Peak XV Partners",
-    7
+    8
+   ],
+   [
+    "Speciale Invest",
+    5
    ],
    [
     "3one4 Capital",
@@ -130,7 +134,7 @@
     5
    ],
    [
-    "Speciale Invest",
+    "Y Combinator",
     4
    ],
    [
@@ -139,10 +143,6 @@
    ],
    [
     "Blume Ventures",
-    4
-   ],
-   [
-    "Together Fund",
     4
    ]
   ]
@@ -388,12 +388,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 50,
-  "total_usd_mn": 398.25,
+  "deal_count": 52,
+  "total_usd_mn": 413.02,
   "top_rounds": [
    [
     "Undisclosed",
-    12
+    14
    ],
    [
     "Seed",
@@ -422,6 +422,10 @@
     3
    ],
    [
+    "Evolvence Equity Partners",
+    2
+   ],
+   [
     "OTP Ventures",
     2
    ],
@@ -435,10 +439,6 @@
    ],
    [
     "Pegasus Finvest",
-    2
-   ],
-   [
-    "Prime Venture Partners",
     2
    ]
   ]
@@ -980,8 +980,8 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 45,
-  "total_usd_mn": 630.88,
+  "deal_count": 46,
+  "total_usd_mn": 635.88,
   "top_rounds": [
    [
     "Undisclosed",

@@ -18,8 +18,8 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 67,
-  "total_usd_mn": 1832.48,
+  "deal_count": 69,
+  "total_usd_mn": 1878.56,
   "top_rounds": [
    [
     "Undisclosed",
@@ -30,12 +30,12 @@
     9
    ],
    [
-    "Series B",
+    "Seed",
     8
    ],
    [
-    "Seed",
-    7
+    "Series B",
+    8
    ]
   ],
   "top_investors": [
@@ -240,8 +240,8 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 102,
-  "total_usd_mn": 1490.73,
+  "deal_count": 103,
+  "total_usd_mn": 1494.63,
   "top_rounds": [
    [
     "Undisclosed",
@@ -257,7 +257,7 @@
    ],
    [
     "Series A",
-    13
+    14
    ]
   ],
   "top_investors": [
@@ -286,11 +286,11 @@
     3
    ],
    [
-    "Daksham Growth Ventures",
+    "Physis Capital",
     2
    ],
    [
-    "Indian Angel Network (IAN)",
+    "Daksham Growth Ventures",
     2
    ]
   ]
@@ -536,12 +536,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 42,
-  "total_usd_mn": 5414.89,
+  "deal_count": 43,
+  "total_usd_mn": 5416.03,
   "top_rounds": [
    [
     "Undisclosed",
-    15
+    16
    ],
    [
     "Seed",

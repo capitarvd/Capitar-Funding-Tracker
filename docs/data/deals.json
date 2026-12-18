@@ -1,5 +1,110 @@
 [
  {
+  "id": "64d526499468",
+  "date": "2026-12-17",
+  "company": "Plutas.ai",
+  "company_brief": "Founded in 2024, Plutas.ai is developing insurance solutions to help people and businesses protect themselves from financial losses caused by extreme weather conditions.",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Seed",
+  "amount_text": "Rs 12.5 Crore",
+  "amount_usd_mn": 1.42,
+  "amount_inr_cr": 12.5,
+  "lead_investors": [
+   "Next Bharat Ventures (NBV)"
+  ],
+  "investors": [],
+  "city": "Hyderabad",
+  "use_of_funds": "develop new insurance products, improve its climate-risk technology and build partnerships with insurance companies, lenders, state governments and other organisations",
+  "headline": "Plutas.ai Secures Rs 12.5 Crore Seed Funding to Expand Climate Insurance Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/plutasai-secures-rs-125-crore-seed-funding-to-expand-climate-insurance-business-12918793"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "ac66ed0f0ed9",
+  "date": "2026-12-17",
+  "company": "Jewelbox",
+  "company_brief": "Founded in May 2022 by Vidita Kochar Jain and Nipun Kochar, Jewelbox sells jewellery made with lab-grown diamonds.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "",
+  "round": "Series A",
+  "amount_text": "$3.9 Million",
+  "amount_usd_mn": 3.9,
+  "amount_inr_cr": 34.32,
+  "lead_investors": [
+   "Physis Capital"
+  ],
+  "investors": [
+   "Dexter Ventures"
+  ],
+  "city": "Kolkata",
+  "use_of_funds": "open more stores across India, build its brand and expand its team",
+  "headline": "Jewelbox Raises $3.9 Million Series A Funding Led by Physis Capital to Expand Retail Network in India",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/jewelbox-raises-39-million-series-a-funding-led-by-physis-capital-to-expand-retail-network-in-india-12917047"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "f90232a3ed2d",
+  "date": "2026-12-17",
+  "company": "Hylan Power One",
+  "company_brief": "Hylan Power One is a deeptech startup working on energy technology. It is focused on building homegrown solutions for energy storage and helping industries reduce their carbon emissions.",
+  "sector": "Climate & Cleantech",
+  "sub_sector": "deeptech startup working on energy technology",
+  "round": "Undisclosed",
+  "amount_text": "Rs 10 Crore",
+  "amount_usd_mn": 1.136,
+  "amount_inr_cr": 10.0,
+  "lead_investors": [
+   "YourNest Venture Capital",
+   "Theia Ventures"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "develop its energy technology in India",
+  "headline": "Hylan Power One Raises Rs 10 Crore Funding from YourNest and Theia Ventures",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/hylan-power-one-raises-rs-10-crore-funding-from-yournest-and-theia-ventures-12918180"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "2e87b35e7ffd",
+  "date": "2026-12-17",
+  "company": "FincFriends",
+  "company_brief": "Founded in 2017, FincFriends operates as a non-deposit-taking NBFC and offers consumer loans through its RupeeRedee app.",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Debt",
+  "amount_text": "Rs 393 Cr",
+  "amount_usd_mn": 44.659,
+  "amount_inr_cr": 393.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "Gurugram",
+  "use_of_funds": "grow its loan portfolio, expand credit access for RupeeRedee borrowers, strengthen operations, and meet working capital requirements",
+  "headline": "FincFriends raises Rs 393 Cr in debt",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
   "id": "e1d6efd50adf",
   "date": "2026-12-16",
   "company": "VyomIC",

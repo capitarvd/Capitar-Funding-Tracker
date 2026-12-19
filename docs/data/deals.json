@@ -1,5 +1,59 @@
 [
  {
+  "id": "bac0bf938fb9",
+  "date": "2026-12-18",
+  "company": "Sugar.fit",
+  "company_brief": "Sugar.fit is a metabolic healthcare platform. Founded in 2021, Sugar.fit focuses on diabetes and obesity management.",
+  "sector": "Healthtech & Biotech",
+  "sub_sector": "metabolic healthcare platform",
+  "round": "Series B",
+  "amount_text": "$17M",
+  "amount_usd_mn": 17.0,
+  "amount_inr_cr": 149.6,
+  "lead_investors": [
+   "Bertelsmann India Investments"
+  ],
+  "investors": [
+   "B Capital"
+  ],
+  "city": "",
+  "use_of_funds": "deployed towards strengthening the company's technology and AI capabilities, expanding its clinical network and physical healthcare infrastructure, broadening its integrated care offerings and acceler",
+  "headline": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "55e1f5e5a37b",
+  "date": "2026-12-18",
+  "company": "Prozo",
+  "company_brief": "Founded by Dr Ashvini Jakhar, Prozo is a technology-led supply chain and logistics company that helps brands manage their storage, transportation and order fulfilment operations.",
+  "sector": "Logistics & Supply Chain",
+  "sub_sector": "",
+  "round": "Series C",
+  "amount_text": "Rs 330 Crore",
+  "amount_usd_mn": 37.5,
+  "amount_inr_cr": 330.0,
+  "lead_investors": [
+   "L Catterton"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "organised retail and logistics solutions continues to grow in India",
+  "headline": "Prozo Raises Rs 330 Crore in Series C Funding Led by L Catterton to Expand Logistics Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/prozo-raises-rs-330-crore-in-series-c-funding-led-by-l-catterton-to-expand-logistics-business-12920607"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
   "id": "64d526499468",
   "date": "2026-12-17",
   "company": "Plutas.ai",

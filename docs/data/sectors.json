@@ -388,8 +388,8 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 52,
-  "total_usd_mn": 413.02,
+  "deal_count": 53,
+  "total_usd_mn": 430.02,
   "top_rounds": [
    [
     "Undisclosed",
@@ -405,7 +405,7 @@
    ],
    [
     "Series B",
-    6
+    7
    ]
   ],
   "top_investors": [
@@ -684,8 +684,8 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 14,
-  "total_usd_mn": 152.72,
+  "deal_count": 15,
+  "total_usd_mn": 190.22,
   "top_rounds": [
    [
     "Undisclosed",
@@ -700,11 +700,15 @@
     2
    ],
    [
-    "Debt",
+    "Series C",
     1
    ]
   ],
   "top_investors": [
+   [
+    "L Catterton",
+    1
+   ],
    [
     "Madhu Kela",
     1
@@ -731,10 +735,6 @@
    ],
    [
     "AJVC",
-    1
-   ],
-   [
-    "Sharrp Ventures",
     1
    ]
   ]

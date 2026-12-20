@@ -1,5 +1,29 @@
 [
  {
+  "id": "aac59d8d307a",
+  "date": "2026-12-19",
+  "company": "Savitar",
+  "company_brief": "Founded by Ashish Kataria, Savitar brings together three businesses.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "$45M",
+  "amount_usd_mn": 45.0,
+  "amount_inr_cr": 396.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "Mumbai",
+  "use_of_funds": "",
+  "headline": "SaaS firm Savitar raises $45M for energy and utilities AI platform",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
   "id": "bac0bf938fb9",
   "date": "2026-12-18",
   "company": "Sugar.fit",

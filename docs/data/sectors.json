@@ -92,8 +92,8 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 175,
-  "total_usd_mn": 2311.92,
+  "deal_count": 176,
+  "total_usd_mn": 2356.92,
   "top_rounds": [
    [
     "Seed",
@@ -105,7 +105,7 @@
    ],
    [
     "Undisclosed",
-    28
+    29
    ],
    [
     "Pre-Seed",

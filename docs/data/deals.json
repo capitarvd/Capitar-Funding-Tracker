@@ -1,5 +1,107 @@
 [
  {
+  "id": "3d7686bd17df",
+  "date": "2026-12-21",
+  "company": "Nootie",
+  "company_brief": "It also plans to open more retail stores and build its leadership team.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 11.3 Crore",
+  "amount_usd_mn": 1.284,
+  "amount_inr_cr": 11.3,
+  "lead_investors": [
+   "Kairon Capital"
+  ],
+  "investors": [
+   "Divisa Family Office",
+   "Innovist co-founders Rohit Chawla",
+   "Sifat Khurana"
+  ],
+  "city": "Delhi",
+  "use_of_funds": "launch new products, expand its distribution network and strengthen its presence across India",
+  "headline": "Nootie Secures Rs 11.3 Crore to Expand India&#x27;s Pet Care Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/nootie-secures-rs-113-crore-12932099"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "cc51d8f5f8d9",
+  "date": "2026-12-21",
+  "company": "Kharesiya Brands",
+  "company_brief": "The company will use the money to grow its business and expand its range of consumer brands.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 20 Crore",
+  "amount_usd_mn": 2.273,
+  "amount_inr_cr": 20.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "grow its business and expand its range of consumer brands",
+  "headline": "Kharesiya Brands Secures Rs 20 Crore in First Funding Round",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/kharesiya-brands-secures-rs-20-crore-12932731"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "58fc7a55fc8e",
+  "date": "2026-12-21",
+  "company": "Entrepreneur and healthcare executive Namita Thapar",
+  "company_brief": "Entrepreneur and healthcare executive Namita Thapar has announced a Rs 10 crore corpus to support women's health in India.",
+  "sector": "Healthtech & Biotech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 10 crore",
+  "amount_usd_mn": 1.136,
+  "amount_inr_cr": 10.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "",
+  "headline": "Namita Thapar pledges Rs 10 Cr to advance women's health",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/herstory/2026/12/namita-thapar-pledges-rs-10-cr-to-advance-womens-health"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "15bcc973ff14",
+  "date": "2026-12-21",
+  "company": "BharatPe",
+  "company_brief": "The approvals allow BharatPe to onboard new business partners, process transactions across payment methods, manage fund settlements and process reimbursements.",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Undisclosed",
+  "amount_usd_mn": null,
+  "amount_inr_cr": null,
+  "lead_investors": [],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "expand its payments business across retail and other merchant categories",
+  "headline": "BharatPe gets RBI nod for online, offline payment aggregation",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/bharatpe-gets-rbi-nod-for-online-offline-payment-aggregation"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
   "id": "aac59d8d307a",
   "date": "2026-12-19",
   "company": "Savitar",

@@ -1,5 +1,161 @@
 [
  {
+  "id": "5485bf56e3f8",
+  "date": "2026-12-23",
+  "company": "Hocco",
+  "company_brief": "Ankit Chona, Founder & Managing Director, HOCCO, said , “When we started Hocco, our ambition was to build an Indian ice cream brand that could challenge conventions, draw inspiration from India's rich food culture and create products that consumers would truly love.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 460 Cr",
+  "amount_usd_mn": 52.273,
+  "amount_inr_cr": 460.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "Ahmedabad",
+  "use_of_funds": "expand its presence across the country and augment its manufacturing capacity, distribution, and cold chain infrastructure",
+  "headline": "Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "8565ee128e7f",
+  "date": "2026-12-23",
+  "company": "Atomgrid",
+  "company_brief": "Founded in 2023 by Siddharth Gupta and Lakshit Bansal, Atomgrid operates under Truuchem Technologies.",
+  "sector": "Manufacturing & Industrial",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 20 Crore",
+  "amount_usd_mn": 2.273,
+  "amount_inr_cr": 20.0,
+  "lead_investors": [
+   "Aavishkaar Capital"
+  ],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "improve its research and development (R&D), add more products to its portfolio and expand its business in international markets",
+  "headline": "Atomgrid Raises Rs 20 Crore from Aavishkaar Capital",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/atomgrid-raises-rs-20-crore-from-aavishkaar-capital-12938534"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "e4e4f4a60d52",
+  "date": "2026-12-22",
+  "company": "Zoomedo",
+  "company_brief": "It also plans to build an AI-powered patient care assistant to make healthcare services easier for patients.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Pre-Seed",
+  "amount_text": "$350K",
+  "amount_usd_mn": 0.35,
+  "amount_inr_cr": 3.08,
+  "lead_investors": [
+   "Utkarsh Classes Founders"
+  ],
+  "investors": [],
+  "city": "Jaipur",
+  "use_of_funds": "grow its business in Jaipur and connect with more surgeons",
+  "headline": "Zoomedo Raises $350K in Pre-Seed Funding Led by Utkarsh Classes Founders",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/zoomedo-raises-350k-in-pre-seed-funding-led-by-utkarsh-classes-founders-12935400"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "54e7a05623e5",
+  "date": "2026-12-22",
+  "company": "Traya",
+  "company_brief": "It currently has 42 offline centres and serves over 20 lakh customers in India.",
+  "sector": "Healthtech & Biotech",
+  "sub_sector": "",
+  "round": "Series C",
+  "amount_text": "Rs 500 Cr",
+  "amount_usd_mn": 56.818,
+  "amount_inr_cr": 500.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "Mumbai",
+  "use_of_funds": "expand its offline centres across the country, strengthen R&D, and enter international markets",
+  "headline": "Hair health startup Traya raises Rs 500 Cr from Verlinvest",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "da34ddc8e5e5",
+  "date": "2026-12-22",
+  "company": "Metafin",
+  "company_brief": "It also plans to improve its technology, strengthen its lending operations and build a larger team to support its growth.",
+  "sector": "Climate & Cleantech",
+  "sub_sector": "",
+  "round": "Series B",
+  "amount_text": "Rs 150 Crore",
+  "amount_usd_mn": 17.045,
+  "amount_inr_cr": 150.0,
+  "lead_investors": [
+   "Lightrock"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "expand its business in existing markets and enter new states",
+  "headline": "Metafin Raises Rs 150 Crore in Series B Funding Led by Lightrock to Expand Solar Financing Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/metafin-raises-rs-150-crore-in-series-b-funding-led-by-lightrock-to-expand-solar-financing-business-12936836"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "61404573829c",
+  "date": "2026-12-22",
+  "company": "Bergner India",
+  "company_brief": "Bergner India is a premium kitchenware and cookware brand. “Building the Bergner in India has been about understanding how Indian kitchens and the people who use them are evolving.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "premium kitchenware and cookware brand",
+  "round": "Undisclosed",
+  "amount_text": "Rs 250 Cr",
+  "amount_usd_mn": 28.409,
+  "amount_inr_cr": 250.0,
+  "lead_investors": [
+   "A91 Partners"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "support the company’s next phase of expansion through product innovation, manufacturing development and strategic opportunities to strengthen its brand portfolio, while expanding its reach across onli",
+  "headline": "Bergner India raises Rs 250 Cr from A91 Partners",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
   "id": "3d7686bd17df",
   "date": "2026-12-21",
   "company": "Nootie",

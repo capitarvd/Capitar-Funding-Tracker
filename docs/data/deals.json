@@ -19,6 +19,42 @@
    {
     "site": "yourstory",
     "url": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina"
+   },
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/hocco-raises-rs-460-crore-from-sofina-to-expand-ice-cream-business-across-india-12938741"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "84eb86669adf",
+  "date": "2026-12-23",
+  "company": "Bounce",
+  "company_brief": "Founded by Vivekananda Hallekere, Anil G and Varun Agni, Bounce operates under WickedRide Adventure Services Private Limited.",
+  "sector": "Mobility & Automotive",
+  "sub_sector": "",
+  "round": "Strategic",
+  "amount_text": "$27 Million",
+  "amount_usd_mn": 27.0,
+  "amount_inr_cr": 237.6,
+  "lead_investors": [
+   "Sofina"
+  ],
+  "investors": [
+   "Accel"
+  ],
+  "city": "Bengaluru",
+  "use_of_funds": "increase its electric scooter fleet from 15,000 to 1 lakh vehicles over the next 24 months",
+  "headline": "Bounce Raises $27 Million Led by Sofina; Eicher Motors Joins as Strategic Investor",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/bounce-raises-27-million-led-by-sofina-eicher-motors-joins-as-strategic-investor-12942566"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/funding-bounce-bags-27m-from-sofina-eicher-motors-others"
    }
   ],
   "extraction": "rules"
@@ -95,6 +131,10 @@
    {
     "site": "yourstory",
     "url": "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
+   },
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/traya-raises-54-million-in-series-c-funding-from-verlinvest-12938586"
    }
   ],
   "extraction": "rules"

@@ -610,8 +610,8 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 13,
-  "total_usd_mn": 479.74,
+  "deal_count": 14,
+  "total_usd_mn": 506.74,
   "top_rounds": [
    [
     "Undisclosed",
@@ -626,14 +626,18 @@
     2
    ],
    [
-    "Series B",
+    "Strategic",
     1
    ]
   ],
   "top_investors": [
    [
     "Accel",
-    2
+    3
+   ],
+   [
+    "Sofina",
+    1
    ],
    [
     "Antler India",
@@ -657,10 +661,6 @@
    ],
    [
     "Uber",
-    1
-   ],
-   [
-    "Info Edge Ventures",
     1
    ]
   ]

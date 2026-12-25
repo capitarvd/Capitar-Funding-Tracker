@@ -240,8 +240,8 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 107,
-  "total_usd_mn": 1578.87,
+  "deal_count": 109,
+  "total_usd_mn": 1589.89,
   "top_rounds": [
    [
     "Undisclosed",
@@ -249,7 +249,7 @@
    ],
    [
     "Seed",
-    20
+    21
    ],
    [
     "Pre-Seed",
@@ -257,7 +257,7 @@
    ],
    [
     "Series A",
-    14
+    15
    ]
   ],
   "top_investors": [
@@ -274,6 +274,10 @@
     4
    ],
    [
+    "Unilever Ventures",
+    3
+   ],
+   [
     "Rebalance",
     3
    ],
@@ -287,10 +291,6 @@
    ],
    [
     "A91 Partners",
-    2
-   ],
-   [
-    "Divisa Family Office",
     2
    ]
   ]

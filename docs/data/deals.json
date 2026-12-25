@@ -1,5 +1,61 @@
 [
  {
+  "id": "d8a819ed1b33",
+  "date": "2026-12-24",
+  "company": "Mainrōse",
+  "company_brief": "It also plans to grow its presence in India's bath and body care market.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "",
+  "round": "Seed",
+  "amount_text": "Rs 15 Crore",
+  "amount_usd_mn": 1.705,
+  "amount_inr_cr": 15.0,
+  "lead_investors": [
+   "Unilever Ventures"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "launch more products, improve product quality, expand its team and explore new sales channels",
+  "headline": "Mainrōse Raises Rs 15 Crore in Seed Funding Led by Unilever Ventures to Expand Body Care Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/mainrōse-raises-rs-15-crore-in-seed-funding-led-by-unilever-ventures-to-expand-body-care-business-12943863"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "06ef54b49f97",
+  "date": "2026-12-24",
+  "company": "Atomberg Innovation",
+  "company_brief": "Atomberg Innovation is the B2B proprietary components subsidiary of home appliances company Atomberg Technologies Limited. Atomberg Innovation supplies motors and controllers to enterprise customers such as Voltas, Godrej and Blue Star.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "B2B proprietary components subsidiary of home appliances com",
+  "round": "Series A",
+  "amount_text": "Rs 81.99 Cr",
+  "amount_usd_mn": 9.317,
+  "amount_inr_cr": 81.99,
+  "lead_investors": [
+   "Mirae Asset Venture Investments (India)",
+   "Jungle Ventures"
+  ],
+  "investors": [
+   "Aar EM Ventures",
+   "Inflexor Ventures"
+  ],
+  "city": "",
+  "use_of_funds": "",
+  "headline": "Atomberg Innovation raises Rs 81.99 Cr in Series A funding round",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
   "id": "5485bf56e3f8",
   "date": "2026-12-23",
   "company": "Hocco",

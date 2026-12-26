@@ -1783,6 +1783,59 @@
    },
    "new_deals": 2,
    "total_deals": 622
+  },
+  {
+   "started": "2026-12-26T04:14:33.988570+00:00",
+   "window": [
+    "2026-12-18",
+    "2026-12-26"
+   ],
+   "extraction": "rules",
+   "sources": {
+    "viestories": {
+     "candidates": 400,
+     "new_urls": 0,
+     "channels": {
+      "daily_sitemap": 15,
+      "news_sitemap": 2,
+      "rss": 7,
+      "listing": 396
+     },
+     "http": {
+      "requests": 58,
+      "errors": 1,
+      "robots_blocked": 0
+     }
+    },
+    "yourstory": {
+     "candidates": 71,
+     "new_urls": 0,
+     "channels": {
+      "sitemap": 71,
+      "news_sitemap": 8,
+      "rss": 1,
+      "funding_listing": 11
+     },
+     "http": {
+      "requests": 171,
+      "errors": 0,
+      "robots_blocked": 0
+     }
+    }
+   },
+   "fill_rates": {
+    "company_brief": 1.0,
+    "sub_sector": 0.188,
+    "amount_usd_mn": 0.938,
+    "lead_investors": 0.625,
+    "investors": 0.25,
+    "city": 0.438,
+    "use_of_funds": 0.812,
+    "round_known": 0.5,
+    "sector_known": 1.0
+   },
+   "new_deals": 0,
+   "total_deals": 622
   }
  ]
 }

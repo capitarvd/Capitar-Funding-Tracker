@@ -240,8 +240,8 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 109,
-  "total_usd_mn": 1589.89,
+  "deal_count": 110,
+  "total_usd_mn": 1592.29,
   "top_rounds": [
    [
     "Undisclosed",
@@ -249,7 +249,7 @@
    ],
    [
     "Seed",
-    21
+    22
    ],
    [
     "Pre-Seed",
@@ -263,7 +263,7 @@
   "top_investors": [
    [
     "Sharrp Ventures",
-    4
+    5
    ],
    [
     "V3 Ventures",
@@ -980,16 +980,16 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 47,
-  "total_usd_mn": 638.15,
+  "deal_count": 49,
+  "total_usd_mn": 1779.52,
   "top_rounds": [
    [
     "Undisclosed",
-    15
+    16
    ],
    [
     "Seed",
-    10
+    11
    ],
    [
     "Series A",
@@ -1001,6 +1001,14 @@
    ]
   ],
   "top_investors": [
+   [
+    "Accel",
+    2
+   ],
+   [
+    "Speciale Invest",
+    2
+   ],
    [
     "Rainmatter",
     2
@@ -1023,14 +1031,6 @@
    ],
    [
     "Skegen Asset Management",
-    2
-   ],
-   [
-    "GJNX Ventures",
-    2
-   ],
-   [
-    "IvyCap Ventures",
     2
    ]
   ]

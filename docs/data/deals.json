@@ -1,5 +1,88 @@
 [
  {
+  "id": "b440dc37ccb8",
+  "date": "2026-12-29",
+  "company": "KleeNest",
+  "company_brief": "Building a Different Approach to Everyday Homecare\nFounded in 2022 by Sumit Batra and Jatin Mahendru, KleeNest is building a home and fabric care brand focused on combining effective cleaning performance with plant-based formulations.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "",
+  "round": "Seed",
+  "amount_text": "$2.4 Million",
+  "amount_usd_mn": 2.4,
+  "amount_inr_cr": 21.12,
+  "lead_investors": [
+   "Sharrp Ventures"
+  ],
+  "investors": [
+   "2026"
+  ],
+  "city": "Gurugram",
+  "use_of_funds": "",
+  "headline": "KleeNest Raises $2.4 Million in Seed Funding Led by Sharrp Ventures to Scale Its Plant-Based Homecare Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/kleenest-raises-24-million-in-seed-funding-led-by-sharrp-ventures-to-scale-its-plant-based-homecare-business-12959028"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "8b3ef08daea5",
+  "date": "2026-12-28",
+  "company": "UNMANND",
+  "company_brief": "It also plans to expand its engineering team and manufacturing capabilities to support potential orders in India and international markets.",
+  "sector": "Manufacturing & Industrial",
+  "sub_sector": "",
+  "round": "Seed",
+  "amount_text": "$5 Million",
+  "amount_usd_mn": 5.0,
+  "amount_inr_cr": 44.0,
+  "lead_investors": [
+   "Accel",
+   "Speciale Invest"
+  ],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "move its FURY aerial interceptor system from proof of concept towards customer deployment",
+  "headline": "UNMANND Raises $5 Million in Seed Funding to Advance FURY Interceptor System",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/unmannd-raises-5-million-in-seed-funding-to-advance-fury-interceptor-system-12956931"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/defence-tech-startup-unmannd-bags-5m-in-seed-funding-led-by-accel-speciale-invest"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "622c53184123",
+  "date": "2026-12-28",
+  "company": "Lam Research",
+  "company_brief": "The 29.69-hectare zone in Doddaballapura will support Lam Research India’s planned production of high-purity silicon components used in semiconductor manufacturing equipment.",
+  "sector": "Manufacturing & Industrial",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 10,000 crore",
+  "amount_usd_mn": 1136.364,
+  "amount_inr_cr": 10000.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "",
+  "headline": "Lam Research gets SEZ approval for Karnataka manufacturing plant",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/lam-research-gets-sez-approval-for-karnataka-manufacturing-plant"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
   "id": "d8a819ed1b33",
   "date": "2026-12-24",
   "company": "Mainrōse",

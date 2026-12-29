@@ -1,5 +1,17 @@
 {
  "weeks": {
+  "2026-W53": {
+   "viestories": {
+    "articles": 2,
+    "deals": 2,
+    "rejected": 0
+   },
+   "yourstory": {
+    "articles": 2,
+    "deals": 2,
+    "rejected": 0
+   }
+  },
   "2026-W52": {
    "yourstory": {
     "articles": 19,
@@ -1942,6 +1954,61 @@
    },
    "new_deals": 0,
    "total_deals": 622
+  },
+  {
+   "started": "2026-12-29T05:25:02.425792+00:00",
+   "window": [
+    "2026-12-21",
+    "2026-12-29"
+   ],
+   "extraction": "rules",
+   "sources": {
+    "viestories": {
+     "candidates": 323,
+     "new_urls": 2,
+     "channels": {
+      "daily_sitemap": 12,
+      "news_sitemap": 1,
+      "rss": 3,
+      "listing": 321
+     },
+     "deals": 2,
+     "http": {
+      "requests": 51,
+      "errors": 1,
+      "robots_blocked": 0
+     }
+    },
+    "yourstory": {
+     "candidates": 35,
+     "new_urls": 2,
+     "channels": {
+      "sitemap": 35,
+      "news_sitemap": 3,
+      "rss": 3,
+      "funding_listing": 10
+     },
+     "deals": 2,
+     "http": {
+      "requests": 172,
+      "errors": 0,
+      "robots_blocked": 0
+     }
+    }
+   },
+   "fill_rates": {
+    "company_brief": 1.0,
+    "sub_sector": 0.125,
+    "amount_usd_mn": 0.938,
+    "lead_investors": 0.625,
+    "investors": 0.25,
+    "city": 0.562,
+    "use_of_funds": 0.75,
+    "round_known": 0.5,
+    "sector_known": 1.0
+   },
+   "new_deals": 3,
+   "total_deals": 625
   }
  ]
 }

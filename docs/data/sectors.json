@@ -1054,9 +1054,13 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 5,
-  "total_usd_mn": 31.86,
+  "deal_count": 6,
+  "total_usd_mn": 35.16,
   "top_rounds": [
+   [
+    "Series B",
+    2
+   ],
    [
     "Seed",
     1
@@ -1068,16 +1072,28 @@
    [
     "Debt",
     1
-   ],
-   [
-    "Pre-Seed",
-    1
    ]
   ],
   "top_investors": [
    [
     "Trifecta Capital",
     2
+   ],
+   [
+    "Equentis",
+    1
+   ],
+   [
+    "India Accelerator",
+    1
+   ],
+   [
+    "Accel India",
+    1
+   ],
+   [
+    "Finvolve",
+    1
    ],
    [
     "Kairon Capital",
@@ -1089,22 +1105,6 @@
    ],
    [
     "Divisa Family Office",
-    1
-   ],
-   [
-    "Kunal Popat",
-    1
-   ],
-   [
-    "Leo Capital",
-    1
-   ],
-   [
-    "The Ventures",
-    1
-   ],
-   [
-    "Hashed",
     1
    ]
   ]

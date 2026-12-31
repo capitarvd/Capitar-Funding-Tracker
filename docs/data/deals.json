@@ -1,5 +1,35 @@
 [
  {
+  "id": "40323b511c31",
+  "date": "2026-12-30",
+  "company": "Uppercase",
+  "company_brief": "Uppercase also plans to expand its product portfolio and strengthen its distribution network.",
+  "sector": "Travel & Hospitality",
+  "sub_sector": "",
+  "round": "Series B",
+  "amount_text": "₹29 crore",
+  "amount_usd_mn": 3.295,
+  "amount_inr_cr": 29.0,
+  "lead_investors": [
+   "Equentis"
+  ],
+  "investors": [
+   "India Accelerator",
+   "Accel India",
+   "Finvolve"
+  ],
+  "city": "Mumbai",
+  "use_of_funds": "",
+  "headline": "Uppercase Secures ₹29 crore in Series B Round Led by Equentis",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/uppercase-secures-29-crore-in-series-b-round-led-by-equentis-12962613"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
   "id": "b440dc37ccb8",
   "date": "2026-12-29",
   "company": "KleeNest",
